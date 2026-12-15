@@ -1,0 +1,112 @@
+{
+  "name": "@brajesh31-dev/kitewright-ui",
+  "version": "1.0.0",
+  "description": "Ten illustrated web controls with self-contained artwork and input-driven choreography.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/kitewright-ui.git"
+  },
+  "homepage": "https://brajesh31-dev.github.io/kitewright-ui/",
+  "bugs": {
+    "url": "https://github.com/brajesh31-dev/kitewright-ui/issues"
+  },
+  "keywords": [
+    "web-components",
+    "custom-elements",
+    "animation",
+    "motion-design",
+    "illustration",
+    "accessibility",
+    "ui-components",
+    "brajesh31-dev"
+  ],
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "default": "./index.js"
+    },
+    "./windline": {
+      "types": "./components/windline/index.d.ts",
+      "import": "./components/windline/index.js",
+      "default": "./components/windline/index.js"
+    },
+    "./sail-swatch": {
+      "types": "./components/sail-swatch/index.d.ts",
+      "import": "./components/sail-swatch/index.js",
+      "default": "./components/sail-swatch/index.js"
+    },
+    "./seam-window": {
+      "types": "./components/seam-window/index.d.ts",
+      "import": "./components/seam-window/index.js",
+      "default": "./components/seam-window/index.js"
+    },
+    "./lantern-switch": {
+      "types": "./components/lantern-switch/index.d.ts",
+      "import": "./components/lantern-switch/index.js",
+      "default": "./components/lantern-switch/index.js"
+    },
+    "./route-tabs": {
+      "types": "./components/route-tabs/index.d.ts",
+      "import": "./components/route-tabs/index.js",
+      "default": "./components/route-tabs/index.js"
+    },
+    "./preflight-checks": {
+      "types": "./components/preflight-checks/index.d.ts",
+      "import": "./components/preflight-checks/index.js",
+      "default": "./components/preflight-checks/index.js"
+    },
+    "./flight-log": {
+      "types": "./components/flight-log/index.d.ts",
+      "import": "./components/flight-log/index.js",
+      "default": "./components/flight-log/index.js"
+    },
+    "./flight-queue": {
+      "types": "./components/flight-queue/index.d.ts",
+      "import": "./components/flight-queue/index.js",
+      "default": "./components/flight-queue/index.js"
+    },
+    "./flight-ledger": {
+      "types": "./components/flight-ledger/index.d.ts",
+      "import": "./components/flight-ledger/index.js",
+      "default": "./components/flight-ledger/index.js"
+    },
+    "./spool-progress": {
+      "types": "./components/spool-progress/index.d.ts",
+      "import": "./components/spool-progress/index.js",
+      "default": "./components/spool-progress/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "components/**/index.js",
+    "components/**/index.d.ts",
+    "components/**/assets/**/*",
+    "components/**/README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "assets/banner.svg"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "node --test",
+    "check": "node scripts/verify.mjs",
+    "build": "node scripts/stage.mjs",
+    "test:browser": "node scripts/browser.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0"
+  }
+}
