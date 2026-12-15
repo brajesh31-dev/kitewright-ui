@@ -40,6 +40,7 @@ try{
  for(const x of await kw('preflight-checks').getByRole('checkbox').all())await x.check();
  assert.equal(await kw('preflight-checks').evaluate(node=>node.value.length),4);
  await kw('flight-log').locator('summary').click();
+ await desktop.waitForFunction(()=>document.querySelector('kw-flight-log').open);
  assert.equal(await kw('flight-log').evaluate(node=>node.open),true);
  const previous=await kw('flight-queue').evaluate(node=>node.value);
  await kw('flight-queue').getByRole('button',{name:/reorder/i}).first().press('Alt+ArrowDown');
