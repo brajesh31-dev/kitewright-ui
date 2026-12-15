@@ -1,0 +1,11 @@
+name: Accessibility and motion
+description: Report a keyboard, touch, motion, contrast, or assistive-technology barrier.
+body:
+  - type: input
+    id: control
+    attributes: {label: Affected control}
+    validations: {required: true}
+  - type: textarea
+    id: barrier
+    attributes: {label: "What stops you using it?", description: "Name the browser or assistive technology, context and reproducible action."}
+    validations: {required: true}
