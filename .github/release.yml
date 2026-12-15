@@ -1,0 +1,8 @@
+changelog:
+  categories:
+    - title: Controls, motion and accessibility
+      labels: [enhancement, accessibility]
+    - title: Fixes and security
+      labels: [bug, security]
+    - title: Documentation and other changes
+      labels: ['*']
