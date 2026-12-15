@@ -1,0 +1,9 @@
+node_modules
+dist/
+release-site/
+artifacts/
+playwright-report/
+test-results/
+coverage/
+*.tgz
+.DS_Store
