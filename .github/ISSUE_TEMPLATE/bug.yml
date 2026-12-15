@@ -1,0 +1,11 @@
+name: Reproducible bug
+description: Report a failure in a control, component entry, or gallery.
+body:
+  - type: input
+    id: version
+    attributes: {label: Component and source version, placeholder: "Windline, Pages revision or package version"}
+    validations: {required: true}
+  - type: textarea
+    id: behavior
+    attributes: {label: Steps and observed versus expected behavior, description: "Include browser and input method."}
+    validations: {required: true}
