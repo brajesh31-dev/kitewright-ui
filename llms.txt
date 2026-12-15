@@ -1,0 +1,8 @@
+# Kitewright UI
+
+> Ten original illustrated Web Components. Browser ESM; zero runtime dependencies.
+
+- [README](README.md): Gallery, component list and example.
+- [Documentation](docs/INDEX.md): Install, architecture, art direction, accessibility and quality.
+- [Catalog](catalog.json): Component IDs and standalone routes.
+- [License](LICENSE): MIT.
