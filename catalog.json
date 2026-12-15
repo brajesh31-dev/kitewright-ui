@@ -1,0 +1,12 @@
+[
+  {"id":"windline","title":"Windline","kind":"Range input","act":"Pull the line","description":"Turn the spool, tension the thread, and lift the painted paper sail.","beats":["Reel preloads","Paper catches","Tail settles"]},
+  {"id":"sail-swatch","title":"Sail Swatch","kind":"Single selection","act":"Choose the paper","description":"Compare sail materials and commit one finish.","beats":["Sample lifts","Light traces paper","Selection latches"]},
+  {"id":"seam-window","title":"Seam Window","kind":"Bounded interval","act":"Set the wind band","description":"Move the lower and upper limits independently without crossing them.","beats":["Bounds change","Seam tensions","Band stabilizes"]},
+  {"id":"lantern-switch","title":"Lantern Switch","kind":"Boolean switch","act":"Open the shutter","description":"Turn the shop lantern on or off without losing focus or state.","beats":["Shutter starts","Light opens","Shadows settle"]},
+  {"id":"route-tabs","title":"Route Tabs","kind":"Tabbed panels","act":"Read the flight map","description":"Compare routes with a keyboard-accessible set of map panels.","beats":["Route chosen","Ink takes its path","Landmarks settle"]},
+  {"id":"preflight-checks","title":"Preflight Checks","kind":"Multi-selection","act":"Check the rig","description":"Check independent items and see what remains before launch.","beats":["Box checked","Ink marks card","Count updates"]},
+  {"id":"flight-log","title":"Flight Log","kind":"Disclosure","act":"Open the notebook","description":"Reveal a field note without leaving the gallery or losing context.","beats":["Cover lifts","Fold opens","Note rests"]},
+  {"id":"flight-queue","title":"Flight Queue","kind":"Reorder","act":"Set launch order","description":"Change the order of launch entries using direct controls.","beats":["Entry picked","Rack reflows","Order confirmed"]},
+  {"id":"flight-ledger","title":"Flight Ledger","kind":"Civil date","act":"Date the entry","description":"Choose a calendar date in local civil time and stamp the entry.","beats":["Date selected","Stamp strikes","Ink dries"]},
+  {"id":"spool-progress","title":"Spool Progress","kind":"Progress indicator","act":"Track retrieval","description":"Display measured progress as the line winds back onto the spool.","beats":["Progress advances","Coils accumulate","Retrieval settles"]}
+]
